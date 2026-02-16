@@ -3,3 +3,8 @@ __pycache__/
 .env
 work/
 agent_status.json
+
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+debug_agent.py
